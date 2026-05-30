@@ -59,8 +59,8 @@ ATIRA continuously collects vulnerability data from multiple open-source intelli
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/atira.git
-cd atira
+git clone https://github.com/beyzabetulay/ATIRA.git
+cd ATIRA
 
 # Configure
 cp infra/.env.example infra/.env
