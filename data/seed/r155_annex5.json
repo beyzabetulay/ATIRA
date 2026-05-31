@@ -1,0 +1,106 @@
+[
+  {
+    "category": "backend_servers",
+    "threats": [
+      {"id": "A.1.1", "description": "Abuse of privileges by staff (insider attack on back-end servers)"},
+      {"id": "A.1.2", "description": "Unauthorized internet access to the server (enabled by backdoors, unpatched system software vulnerabilities, SQL attacks or other means)"},
+      {"id": "A.1.3", "description": "Unauthorized physical access to the server (by means of USB sticks or other media connecting to the server)"},
+      {"id": "A.1.4", "description": "Attack on back-end server stops it functioning, for example it prevents it from interacting with vehicles and providing services they rely on"},
+      {"id": "A.1.5", "description": "Loss of information in the cloud. Sensitive data may be lost due to attacks or accidents when data is stored by third-party cloud service providers"}
+    ]
+  },
+  {
+    "category": "communication_channels",
+    "threats": [
+      {"id": "B.1.1", "description": "Spoofing of messages (e.g. 802.11p V2X during platooning) by impersonation"},
+      {"id": "B.1.2", "description": "Sybil attack (in order to spoof other vehicles as if there are many vehicles on the road)"},
+      {"id": "B.2.1", "description": "Communication channels permit code injection, for example tampered software binary might be injected into the communication stream"},
+      {"id": "B.2.2", "description": "Communication channels permit manipulated messages/ data to be received by the vehicle or that data/messages they carry could be manipulated"},
+      {"id": "B.2.3", "description": "Communication channels permit overwriting of information"},
+      {"id": "B.2.4", "description": "Communication channels permit data/code on the vehicle to be wiped or otherwise altered"},
+      {"id": "B.2.5", "description": "Communication channels permit introduction of data/code to the vehicle"},
+      {"id": "B.3.1", "description": "Receiving large amounts of garbage data/messages from an attacker (a denial-of-service attack)"},
+      {"id": "B.3.2", "description": "Black hole attack, in order to disrupt communication between vehicles the attacker is able to block the transfer of messages between vehicles"},
+      {"id": "B.4.1", "description": "An unauthorized user is able to gain privileged access, for example root access"},
+      {"id": "B.4.2", "description": "Eavesdropping on information/interfering with communication via radio or intercepting information from vehicle-to-vehicle, vehicle-to-infrastructure or vehicle-to-backend communications"}
+    ]
+  },
+  {
+    "category": "update_procedures",
+    "threats": [
+      {"id": "C.1.1", "description": "Compromise of over-the-air software update procedures. This includes fabricating the system update program or firmware"},
+      {"id": "C.1.2", "description": "Compromise of local/physical software update procedures. This includes fabricating the system update program or firmware"},
+      {"id": "C.1.3", "description": "The software is manipulated before the update process (and is therefore corrupted) but the update process is intact"},
+      {"id": "C.1.4", "description": "Compromise of cryptographic keys of the software update server to allow invalid update"},
+      {"id": "C.1.5", "description": "Denial of service attack against update server or network to prevent rollout of critical software updates and/or unlock of customer specific features"}
+    ]
+  },
+  {
+    "category": "human_actions",
+    "threats": [
+      {"id": "D.1.1", "description": "A legitimate actor is able to take actions that would unwittingly facilitate a cyber attack"},
+      {"id": "D.1.2", "description": "Defined security procedures are not followed"},
+      {"id": "D.1.3", "description": "Social engineering attack (e.g. phishing) to gain access to vehicle systems or data"},
+      {"id": "D.1.4", "description": "Physical manipulation or tampering with vehicle systems by maintenance/service personnel"}
+    ]
+  },
+  {
+    "category": "external_connectivity",
+    "threats": [
+      {"id": "E.1.1", "description": "Manipulation of functions designed to remotely operate vehicle systems, such as remote key, immobilizer and charging pile"},
+      {"id": "E.1.2", "description": "Manipulation of vehicle telematics (e.g. manipulate temperature measurement of sensitive goods, remotely unlock cargo doors)"},
+      {"id": "E.1.3", "description": "Interference with short range wireless systems or sensors"},
+      {"id": "E.1.4", "description": "Corrupted applications, or those with poor software security, used as a method to attack vehicle systems"},
+      {"id": "E.2.1", "description": "External interfaces such as USB or other ports used as a point of attack, for example through code injection"},
+      {"id": "E.2.2", "description": "Media infected with a virus connected to the vehicle"},
+      {"id": "E.2.3", "description": "Diagnostic access (e.g. dongles in OBD port) used to facilitate an attack, e.g. manipulate vehicle parameters (directly or indirectly)"},
+      {"id": "E.3.1", "description": "Manipulation of hardware or software facilitates an attack or fails to meet design criteria to stop an attack"},
+      {"id": "E.3.2", "description": "Insufficient hardware or software engineering enables cyber attack"},
+      {"id": "E.3.3", "description": "Design vulnerability permitting attack or insufficient design criteria to stop an attack"},
+      {"id": "E.3.4", "description": "Introduction of vulnerabilities through the supply chain"},
+      {"id": "E.3.5", "description": "Unintended transfer of data (e.g. information leaks due to improper data sharing/handling between vehicles, users, or backend)"}
+    ]
+  },
+  {
+    "category": "data_code",
+    "threats": [
+      {"id": "F.1.1", "description": "Extraction of copyright or proprietary software from vehicle systems (product piracy / stolen software)"},
+      {"id": "F.1.2", "description": "Unauthorized access to the owner's privacy information such as personal identity, payment account information, address book information, location information, vehicle's electronic ID"},
+      {"id": "F.1.3", "description": "Extraction of cryptographic keys"},
+      {"id": "F.2.1", "description": "Manipulation of the vehicle's electronic identity"},
+      {"id": "F.2.2", "description": "Fraud of identity. For example if a user wants to display a different identity when communicating with toll systems, manufacturer backend"},
+      {"id": "F.2.3", "description": "Action to circumvent monitoring systems (e.g. hacking/tampering/blocking of messages such as ODX tracker data, or number of run times)"},
+      {"id": "F.2.4", "description": "Data manipulation to falsify vehicle's driving data (e.g. mileage, driving speed, driving directions)"},
+      {"id": "F.2.5", "description": "Unauthorized changes to system diagnostic data"},
+      {"id": "F.3.1", "description": "Illegitimate tampering of the vehicle owner or operator's information, e.g. forging vehicle keeper's identity"},
+      {"id": "F.3.2", "description": "Introducing malicious internal (e.g. CAN) messages"},
+      {"id": "F.3.3", "description": "Introducing malicious V2X messages, e.g. infrastructure to vehicle, or vehicle-to-vehicle messages (e.g. CAM, DENM)"},
+      {"id": "F.3.4", "description": "Introducing malicious diagnostic messages"},
+      {"id": "F.3.5", "description": "Introducing malicious proprietary messages (e.g. those normally sent from OEM or component/system/function supplier)"},
+      {"id": "F.4.1", "description": "Uploading malware/malicious vehicle software or extracting data (write/read attack)"},
+      {"id": "F.4.2", "description": "Introduction of malware via external media (e.g. USB drives)"},
+      {"id": "F.4.3", "description": "Introduction of malware via communication channels other than external media"}
+    ]
+  },
+  {
+    "category": "vehicle_vulnerabilities",
+    "threats": [
+      {"id": "G.1.1", "description": "A short encryption key combined with a large time window allows attacker to break encryption"},
+      {"id": "G.1.2", "description": "Insufficient use of cryptographic algorithms to protect sensitive systems"},
+      {"id": "G.1.3", "description": "Using already or soon to be deprecated cryptographic algorithms"},
+      {"id": "G.2.1", "description": "Hardware or software, engineered to enable an attack or failing to meet design criteria to stop an attack"},
+      {"id": "G.2.2", "description": "Software bugs can be a basis for potential exploitable vulnerabilities. This is especially true if software has not been tested to verify that known bad code/bugs is not present and reduces the risk of presence of unknown bad code/bugs"},
+      {"id": "G.2.3", "description": "Using remainders from development (e.g. debug ports, JTAG ports, microprocessor test modes, developer/tester access) as an entry point for attacks"},
+      {"id": "G.2.4", "description": "Superfluous internet ports left open providing access to network systems"},
+      {"id": "G.2.5", "description": "Circumvention of network separation to gain control, e.g. use of unprotected gateways, or unprotected vehicle-to-vehicle access points (such as truck-trailer CAN bus), to circumvent protections and gain access to privileged network segments"},
+      {"id": "G.3.1", "description": "Denial of service, for example this can be triggered on the internal network by flooding a CAN bus, or by provoking faults on an ECU via high rate of messaging"},
+      {"id": "G.3.2", "description": "Physical manipulation to disable an ECU, sensor or control module, e.g. by soldering/cutting connections, or by electro-magnetic interference"},
+      {"id": "G.3.3", "description": "Manipulation of ECU parameters via diagnostic port, in order to alter/circumvent vehicle safety functions"},
+      {"id": "G.3.4", "description": "Interference with the proper functioning of the vehicle key management system"},
+      {"id": "G.3.5", "description": "Replay attack, for example an attack against a communication gateway allows the attacker to downgrade software of an ECU or firmware of the gateway"},
+      {"id": "G.3.6", "description": "Disruption of power supply (hardware attack)"},
+      {"id": "G.3.7", "description": "Physical alteration to components (hardware trojans, unauthorized component replacement, etc.)"},
+      {"id": "G.3.8", "description": "Sensor spoofing attacks via physical means (e.g. manipulating GPS signals, radar reflections, camera inputs)"}
+    ]
+  }
+]
